@@ -1,0 +1,18 @@
+# Ignore everything by default
+*
+
+# Allow directories
+!*/
+
+# Include source code and documentation
+!*.py
+!README.md
+!.gitignore
+!requirements.txt
+!pyproject.toml
+
+# Exclude datasets and caches
+4256_dataset_split/
+__pycache__/
+.venv/
+venv/
